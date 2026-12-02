@@ -176,9 +176,10 @@ img { max-width: 100%; }
 .foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
 .foot p { margin: 0; }
 @media (min-width: 900px) {
-  .hero { padding-bottom: 4.5rem; }
-  .hero-grid { grid-template-columns: 1.1fr 0.9fr; gap: 4rem; }
-  .hero h1 { font-size: clamp(2.5rem, 3.6vw, 3.5rem); }
+  .hero { padding-bottom: 5.5rem; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: clamp(2.75rem, 5vw, 4.75rem); line-height: 1.08; max-width: 16em; }
+  .hero .proof { font-size: 1.25rem; max-width: 40rem; }
   .section { padding-top: 5rem; }
   .project { grid-template-columns: 1.15fr 0.85fr; gap: 2.5rem; }
   .split { grid-template-columns: 1fr 2fr; gap: 3rem; }
