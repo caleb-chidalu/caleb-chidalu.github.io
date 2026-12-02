@@ -20,38 +20,60 @@
 </head>
 <body>
 
-  <header class="hero">
-    <div class="wrap">
-      <p class="name">Caleb Chidalu</p>
-      <h1>I design ecommerce screens that build trust, remove friction, and turn hesitant shoppers into confident customers.</h1>
-      <p class="proof">Proof: Cozyfeel, a furniture shopping app I designed from scratch, with trust signals from first browse to delivery tracking.</p>
-      <a class="btn" href="#work">View my work</a>
+  <header class="hero" id="top">
+    <div class="shell">
+      <nav class="topbar" aria-label="Main">
+        <a class="name" href="#top">Caleb Chidalu</a>
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1>I design ecommerce screens that build trust, remove friction, and turn hesitant shoppers into confident customers.</h1>
+          <p class="proof">Proof: Cozyfeel, a furniture shopping app I designed from scratch, with trust signals from first browse to delivery tracking.</p>
+          <p class="hero-actions"><a class="btn" href="#work">View my work</a> <a class="btn ghost" href="cozyfeel.html">Read the case study</a></p>
+        </div>
+        <a class="hero-art" href="cozyfeel.html" aria-label="Open the Cozyfeel case study"><img src="images/cozyfeel/hero-mockup.png" alt="Cozyfeel splash and home screens shown on two phones"></a>
+      </div>
     </div>
   </header>
 
   <main>
-    <section id="work" class="wrap">
+    <section id="work" class="shell section">
       <h2>Work</h2>
-      <article class="item">
-        <a href="cozyfeel.html"><img src="images/cozyfeel/hero-mockup.png" alt="Cozyfeel splash and home screens shown on two phones"></a>
-        <h3>Cozyfeel</h3>
-        <p>A furniture shopping app I designed from scratch, from research and personas to a design system and a tested prototype. Built around trust, from payment tags to delivery tracking.</p>
-        <p class="actions"><a class="btn" href="cozyfeel.html">View case study</a> <a class="btn alt" href="https://www.figma.com/proto/U1Fa5lpKaPIVjOe6YGn0dT/My-designs?node-id=3476-7153&amp;viewport=-548%2C235%2C0.13&amp;t=57KGGntZQopBu7ka-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=3476%3A7027&amp;page-id=2223%3A3764" target="_blank" rel="noopener">View prototype</a></p>
+      <article class="project">
+        <div class="shots">
+          <img src="images/cozyfeel/screen-home.png" alt="Cozyfeel home screen" loading="lazy">
+          <img src="images/cozyfeel/screen-product.png" alt="Cozyfeel product detail screen" loading="lazy">
+          <img src="images/cozyfeel/screen-tracking.png" alt="Cozyfeel order tracking screen" loading="lazy">
+        </div>
+        <div class="project-copy">
+          <h3>Cozyfeel</h3>
+          <p>A furniture shopping app I designed from scratch, from research and personas to a design system and a tested prototype. Built around trust, from payment tags to delivery tracking.</p>
+          <p class="actions"><a class="btn" href="cozyfeel.html">View case study</a> <a class="btn alt" href="https://www.figma.com/proto/U1Fa5lpKaPIVjOe6YGn0dT/My-designs?node-id=3476-7153&amp;viewport=-548%2C235%2C0.13&amp;t=57KGGntZQopBu7ka-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=3476%3A7027&amp;page-id=2223%3A3764" target="_blank" rel="noopener">View prototype</a></p>
+        </div>
       </article>
     </section>
 
-    <section id="about" class="wrap">
+    <section id="about" class="shell section split">
       <h2>About</h2>
       <p>I am a product designer and web developer based in Port Harcourt, Nigeria. I focus on ecommerce because that is where unclear screens cost money: shoppers hesitate, and they leave.</p>
     </section>
 
-    <section id="posts" class="wrap">
-      <h2>Posts</h2>
-      <p>Writing on ecommerce design is coming soon.</p>
-    </section>
-
-    <section id="contact" class="wrap">
-      <h2>Get in touch</h2>
+    <section id="contact" class="shell section split">
+      <div>
+        <h2>Get in touch</h2>
+        <p class="or">Prefer a call? <a href="https://cal.com/caleb-chidalu/15min">Book 15 minutes</a>.</p>
+        <ul class="links">
+          <li><a href="https://www.linkedin.com/in/caleb-chidalu-4600a1340/">LinkedIn</a></li>
+          <li><a href="https://github.com/caleb-chidalu">GitHub</a></li>
+          <li><a href="cv.pdf">CV (PDF)</a></li>
+          <li><a href="https://cal.com/caleb-chidalu">Booking page</a></li>
+        </ul>
+      </div>
       <form name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="contact">
         <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
@@ -60,17 +82,10 @@
         <p><label for="message">What would you like to talk about?</label><textarea id="message" name="message" rows="5" required></textarea></p>
         <button class="btn" type="submit">Send a message</button>
       </form>
-      <p class="or">Prefer a call? <a href="https://cal.com/caleb-chidalu/15min">Book 15 minutes</a>.</p>
-      <ul class="links">
-        <li><a href="https://www.linkedin.com/in/caleb-chidalu-4600a1340/">LinkedIn</a></li>
-        <li><a href="https://github.com/caleb-chidalu">GitHub</a></li>
-        <li><a href="cv.pdf">CV (PDF)</a></li>
-        <li><a href="https://cal.com/caleb-chidalu">Booking page</a></li>
-      </ul>
     </section>
   </main>
 
-  <footer class="wrap">
+  <footer class="shell foot">
     <p>&copy; 2026 Caleb Chidalu</p>
     <a href="https://internship.flyrank.ai/verify?id=FR-D1-T668H-R789R&amp;first_name=Caleb" target="_blank" rel="noopener noreferrer"
    aria-label="Verify Caleb's FlyRank AI Internship credential"
@@ -80,6 +95,7 @@
   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" style="display:block;flex:none;opacity:1;transform:none;max-width:none"><circle cx="12" cy="12" r="10" stroke="#1A7A4A" stroke-width="1.5" /><path d="M7.9 12.3l2.8 2.8 5.4-5.8" stroke="#1A7A4A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
 </a>
   </footer>
+
 
 <script>
   document.querySelector('form').addEventListener('submit', function () {
