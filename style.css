@@ -181,7 +181,11 @@ img { max-width: 100%; }
   .hero h1 { font-size: clamp(2.75rem, 5vw, 4.75rem); line-height: 1.08; max-width: 16em; }
   .hero .proof { font-size: 1.25rem; max-width: 40rem; }
   .section { padding-top: 5rem; }
-  .project { grid-template-columns: 1.15fr 0.85fr; gap: 2.5rem; }
+  .project { gap: 2rem; }
   .split { grid-template-columns: 1fr 2fr; gap: 3rem; }
 }
 @media (max-width: 480px) { .hero-actions .btn { width: 100%; text-align: center; } .topbar ul { gap: 1rem; } }
+
+.cover { display: block; }
+.cover img { display: block; width: 100%; height: auto; border-radius: 0.75rem; border: 1px solid #DDE5C4; }
+.project-copy { max-width: 46rem; }
