@@ -93,12 +93,23 @@ img { max-width: 100%; }
   padding: 0 clamp(1.25rem, 5vw, 2.5rem);
 }
 
+/* ===== Fixed topbar wrapper ===== */
+.nav-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: var(--ink);
+  z-index: 500;
+}
+
 /* ===== Hero ===== */
 .hero {
   background: var(--ink);
   color: var(--cream);
   padding: 0 0 3.5rem;
   position: relative;
+  margin-top: 4.5rem;
 }
 
 /* ===== Topbar ===== */
