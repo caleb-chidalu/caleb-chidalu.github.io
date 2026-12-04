@@ -5,14 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Caleb Chidalu | Ecommerce Product Designer</title>
   <meta name="description" content="Caleb Chidalu designs ecommerce screens that build trust, remove friction, and turn hesitant shoppers into confident customers.">
+  <link rel="canonical" href="https://caleb-chidalu.github.io/">
   <meta property="og:title" content="Caleb Chidalu | Ecommerce Product Designer">
   <meta property="og:description" content="Caleb Chidalu designs ecommerce screens that build trust and remove friction.">
-  <meta property="og:url" content="https://caleb-chidalu.netlify.app/">
+  <meta property="og:url" content="https://caleb-chidalu.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://caleb-chidalu.netlify.app/og-image.png">
+  <meta property="og:image" content="https://caleb-chidalu.github.io/og-image.png">
   <meta property="og:site_name" content="Caleb Chidalu">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
@@ -97,9 +98,12 @@
             <li><a href="https://cal.com/caleb-chidalu">Booking page</a></li>
           </ul>
         </div>
-        <form name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="contact">
-          <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
+        <form name="contact" method="POST" action="https://api.web3forms.com/submit">
+          <input type="hidden" name="access_key" value="PASTE_YOUR_WEB3FORMS_KEY_HERE">
+          <input type="hidden" name="subject" value="New message from your portfolio">
+          <input type="hidden" name="from_name" value="Portfolio contact form">
+          <input type="hidden" name="redirect" value="https://caleb-chidalu.github.io/thanks.html">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
           <p><label for="name">Your name</label><input id="name" name="name" type="text" required></p>
           <p><label for="email">Your email</label><input id="email" name="email" type="email" required></p>
           <p><label for="message">What would you like to talk about?</label><textarea id="message" name="message" rows="5" required></textarea></p>
