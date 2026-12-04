@@ -29,14 +29,20 @@
           <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">&#9776;</button>
+        <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
       </nav>
     </div>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
       <a href="#work">Work</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
+
     <div class="shell">
       <div class="hero-grid">
         <div class="hero-copy">
@@ -72,30 +78,32 @@
 
     </section>
 
-    <section id="about" class="shell section split">
+    <section id="about" class="shell section">
       <h2>About</h2>
       <p>I am a product designer and framer web designer based in Port Harcourt, Nigeria. I focus on ecommerce because that is where unclear screens cost money: shoppers hesitate, and they leave.</p>
     </section>
 
-    <section id="contact" class="shell section split">
-      <div>
-        <h2>Get in touch</h2>
-        <p class="or">Prefer a call? <a href="https://cal.com/caleb-chidalu/15min">Book 15 minutes</a>.</p>
-        <ul class="links">
-          <li><a href="https://www.linkedin.com/in/caleb-chidalu-4600a1340/">LinkedIn</a></li>
-          <li><a href="https://github.com/caleb-chidalu">GitHub</a></li>
-          <li><a href="cv.pdf">CV (PDF)</a></li>
-          <li><a href="https://cal.com/caleb-chidalu">Booking page</a></li>
-        </ul>
+    <section id="contact" class="shell section">
+      <div class="split">
+        <div>
+          <h2>Get in touch</h2>
+          <p class="or">Prefer a call? <a href="https://cal.com/caleb-chidalu/15min">Book 15 minutes</a>.</p>
+          <ul class="links">
+            <li><a href="https://www.linkedin.com/in/caleb-chidalu-4600a1340/">LinkedIn</a></li>
+            <li><a href="https://github.com/caleb-chidalu">GitHub</a></li>
+            <li><a href="cv.pdf">CV (PDF)</a></li>
+            <li><a href="https://cal.com/caleb-chidalu">Booking page</a></li>
+          </ul>
+        </div>
+        <form name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
+          <p><label for="name">Your name</label><input id="name" name="name" type="text" required></p>
+          <p><label for="email">Your email</label><input id="email" name="email" type="email" required></p>
+          <p><label for="message">What would you like to talk about?</label><textarea id="message" name="message" rows="5" required></textarea></p>
+          <button class="btn" type="submit">Send a message</button>
+        </form>
       </div>
-      <form name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="contact">
-        <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
-        <p><label for="name">Your name</label><input id="name" name="name" type="text" required></p>
-        <p><label for="email">Your email</label><input id="email" name="email" type="email" required></p>
-        <p><label for="message">What would you like to talk about?</label><textarea id="message" name="message" rows="5" required></textarea></p>
-        <button class="btn" type="submit">Send a message</button>
-      </form>
     </section>
   </main>
 
@@ -116,6 +124,7 @@
 
   menuBtn.addEventListener('click', function () {
     const isOpen = mobileNav.classList.toggle('open');
+    menuBtn.classList.toggle('open', isOpen);
     menuBtn.setAttribute('aria-expanded', isOpen);
     menuBtn.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
   });
@@ -123,6 +132,7 @@
   mobileNav.querySelectorAll('a').forEach(function (link) {
     link.addEventListener('click', function () {
       mobileNav.classList.remove('open');
+      menuBtn.classList.remove('open');
       menuBtn.setAttribute('aria-expanded', 'false');
       menuBtn.setAttribute('aria-label', 'Open menu');
     });
