@@ -281,4 +281,15 @@ form textarea:focus-visible {
   .hero-actions .btn { width: 100%; text-align: center; }
   .actions .btn { width: 100%; text-align: center; }
   .section { padding-top: 2.5rem; }
+
+  /* Fix: sections that use .shell already get padding from it,
+     but the shell padding wasn't applying. Force it. */
+  .shell { padding-left: 1.25rem; padding-right: 1.25rem; }
+
+  /* Smaller cards on mobile */
+  .project { padding: 0.875rem; gap: 0.875rem; }
+  .project-copy h3 { font-size: 1.1rem; }
+  .project-copy p { font-size: 0.9rem; line-height: 1.5; margin: 0.25rem 0 0; }
+  .actions { gap: 0.5rem; margin-top: 0.75rem; }
+  .actions .btn { font-size: 0.875rem; padding: 0.6rem 1rem; }
 }
